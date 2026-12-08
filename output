@@ -1,0 +1,5 @@
+Enter number of requests: 4
+Enter request queue: 2 4 9 7
+Enter initial head position: 4
+Seek Sequence: 4 -> 4 -> 2 -> 7 -> 9
+Total Head Movement = 9
